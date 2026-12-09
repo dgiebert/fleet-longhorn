@@ -7,7 +7,7 @@ labels:
 # Custom helm options
 helm:
   releaseName: longhorn
-  chart: oci://registry.suse.com/rancher/catalog/longhorn-crd
+  chart: oci://registry.suse.com/rancher/catalog/longhorn
   version: 109.2.0+up1.10.2
   values:
     networkPolicies:

@@ -8,7 +8,6 @@ helm:
   releaseName: longhorn-crd
   chart: oci://registry.suse.com/rancher/catalog/longhorn-crd
   version: 109.2.0+up1.10.2
-  takeOwnership: true
 
 # https://longhorn.io/docs/1.8.0/deploy/install/install-with-fleet/#installing-longhorn
 # diff:
