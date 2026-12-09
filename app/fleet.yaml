@@ -9,7 +9,7 @@ helm:
   releaseName: longhorn
   chart: longhorn
   repo: https://charts.rancher.io
-  version: 107.2.1+up1.10.2
+  version: 109.2.0+up1.10.2
   values:
     networkPolicies:
       enabled: true
