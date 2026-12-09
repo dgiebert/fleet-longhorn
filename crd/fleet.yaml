@@ -6,8 +6,7 @@ labels:
 # Custom helm options
 helm:
   releaseName: longhorn-crd
-  chart: longhorn-crd
-  repo: https://charts.rancher.io
+  chart: oci://registry.suse.com/rancher/catalog/longhorn-crd
   version: 109.2.0+up1.10.2
 
 # https://longhorn.io/docs/1.8.0/deploy/install/install-with-fleet/#installing-longhorn

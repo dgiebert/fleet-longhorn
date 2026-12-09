@@ -7,9 +7,8 @@ labels:
 # Custom helm options
 helm:
   releaseName: longhorn
-  chart: longhorn
-  repo: https://charts.rancher.io
-  version: 109.2.0+up1.10.2
+  chart: oci://registry.suse.com/rancher/catalog/longhorn-crd
+  version: 109.2.0_up1.10.2
   values:
     networkPolicies:
       enabled: true
